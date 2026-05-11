@@ -59,12 +59,13 @@ This project transforms complex algorithmic concepts into an interactive and vis
 # 📸 Project Screenshots
 
 ## 🏰 Main Interface
-<img src="ADD_SCREENSHOT_HERE" width="100%" />
+<img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/e7f46b78-a3d9-4ddb-820e-2069b9d2bb1e" />
 
+                                    ✨ Magical Route Visualization 🪄 Secret Chambers & Portals
 ---
 
-## ✨ Magical Route Visualization 🪄 Secret Chambers & Portals
-<img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/e7f46b78-a3d9-4ddb-820e-2069b9d2bb1e" />
+
+
 
 
 ---
