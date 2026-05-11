@@ -73,11 +73,21 @@ This project transforms complex algorithmic concepts into an interactive and vis
 ## 📊 Algorithm Working
 <img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/a19f77d0-abe2-498c-ba14-47ef031195cf" />
 
+
+                                                    Hallway -> Tower     
+                                                   
+
 <img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/f9b2a9b8-9521-40cf-a153-5494925d902b" />
+
+                                           Hallway -> Library -> Classromm -> Great -> Hall -> Dungeon -> Tower
 
 <img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/fdb330ff-3de5-446f-83c0-379cb9cc6e84" />
 
+                                                         Total Cost = 8 
+
 <img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/4d0da7ef-5b43-44d3-99b8-178336a448f4" />
+
+                                                         Total Cost = 12
 
 
 
